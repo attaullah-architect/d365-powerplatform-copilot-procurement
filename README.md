@@ -38,7 +38,7 @@ Because Dynamics 365 Finance & Operations connects natively to Dataverse via **V
 ---
 
 ## 📸 Live Demo & Execution Trace
-demo-pr-lookup.png
+[demo-pr-lookup.png](https://github.com/attaullah-architect/d365-powerplatform-copilot-procurement/blob/115e9e0b347801baeedd0a1838fbff66a41eb758/demo-pr-lookup.png)
 * **End-to-End Query:** User asks *"What is the status of PR-101 and who is the approver?"* → Agent extracts `PR-101`, invokes `Get-PR-Details`, and returns `Pending Manager Approval` / `Ahmed Al-Mansoori`.
 
 ---
